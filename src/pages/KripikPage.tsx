@@ -5,7 +5,7 @@ import {
   Leaf, Flame, Package, Award, Check,
 } from "lucide-react";
 
-import snackBagsImg from "@/imports/Snacks_Studio_Shoot_-_Cloud_Background.jpg";
+import snackBagsImg from "@/imports/kripik/snack-bags-hero.jpg";
 
 // ─── Brand Data ──────────────────────────────────────────────────────────────
 
